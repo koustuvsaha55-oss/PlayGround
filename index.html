@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<meta name="theme-color" content="#101715" />
+<title>GTA Premium — Neon Coast</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="game-shell">
+  <div id="game-view"></div>
+  <div class="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">GP<span>✦</span></div><div><b>GTA <i>PREMIUM</i></b><small>NEON COAST • FREE ROAM</small></div></div>
+    <div class="top-right"><span class="live-dot"></span><span id="clock">18:42</span><span class="weather">☀ &nbsp; 28°</span><button id="phone-open" class="phone-shortcut">▣ <span>PHONE</span> <kbd>TAB</kbd></button></div>
+  </header>
+  <section class="mission-card glass"><div class="eyebrow"><span class="tiny-star">✦</span> THE CITY IS YOURS</div><h1>Make your<br><em>own</em> coastline.</h1><p>Sunset Boulevard is calling.<br>Find a ride. See where the night takes you.</p><div class="mission-meta"><span class="pulse"></span> FREE ROAM <span class="meta-sep">/</span> NO OBJECTIVE</div></section>
+  <div class="location-chip glass"><span class="location-icon">⌖</span><div><small>CURRENT DISTRICT</small><b id="district">Vespucci Beach</b></div></div>
+  <div class="wanted glass"><span class="wanted-label">WANTED</span><span id="stars">☆☆☆☆☆</span><span class="wanted-caption" id="wanted-caption">KEEP IT COOL</span></div>
+  <div class="minimap-frame glass"><div class="map-title"><span>NEON COAST</span><span class="map-north">N ↑</span></div><canvas id="minimap" width="220" height="220"></canvas><div class="map-footer"><span><i class="map-dot player-dot"></i> YOU</span><span><i class="map-dot shop-dot"></i> SHOPS</span></div></div>
+  <div class="status-row"><div class="status-card glass"><span class="stat-icon">＄</span><div><small>CASH</small><b id="cash">$ 2,450</b></div></div><div class="status-card glass"><span class="stat-icon health-icon">✚</span><div><small>VITALS</small><div class="health-track"><i></i></div></div></div></div>
+  <div id="prompt" class="interaction-prompt"><kbd>E</kbd><span>Enter vehicle</span></div>
+  <div id="toast" class="toast"></div>
+  <div class="touch-controls"><div class="touch-pad"><button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div></div><button class="touch-action" id="touch-action">E<br><small>USE</small></button></div>
+  <footer class="controls glass"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <label>MOVE</label></span><span><kbd>SHIFT</kbd> <label>SPRINT</label></span><span><kbd>E</kbd> <label>INTERACT / DRIVE</label></span><span><kbd>TAB</kbd> <label>PHONE</label></span><span class="control-help">DRAG TO LOOK</span></footer>
+  <section id="phone" class="phone-overlay" aria-hidden="true"><div class="phone-device"><div class="phone-camera"></div><div class="phone-head"><span>NEON MOBILE</span><button id="phone-close">×</button></div><div class="phone-time" id="phone-time">18:42</div><div class="phone-date">THURSDAY • VESPUCCI</div><div class="phone-screen"><div class="app-grid"><button class="app" data-app="map"><span class="app-icon app-map">⌖</span><small>Map</small></button><button class="app" data-app="contacts"><span class="app-icon app-contact">◉</span><small>Contacts</small></button><button class="app" data-app="camera"><span class="app-icon app-camera">▣</span><small>Camera</small></button><button class="app" data-app="cheats"><span class="app-icon app-cheat">⌘</span><small>Quick dial</small></button></div><div id="phone-content" class="phone-content"><div class="phone-note"><span>◈ &nbsp; CITY SERVICES</span><b>Welcome to Neon Coast.</b><p>Explore the city, discover local businesses, and keep an eye on your wanted level.</p></div></div></div><div class="phone-dock"><span>◉</span><span>◎</span><span>▤</span></div><div class="phone-hint">TAP AN APP TO OPEN</div></div></section>
+  <section id="intro" class="intro"><div class="intro-card"><div class="intro-logo">GP<span>✦</span></div><div class="intro-kicker">A COASTAL CITY SANDBOX</div><h2>Welcome to<br><em>Neon Coast.</em></h2><p>A city built for your own story. Walk the strip, take a car for a spin, and explore the neighborhood.</p><div class="intro-controls"><span>WASD <small>MOVE</small></span><span>E <small>INTERACT</small></span><span>TAB <small>PHONE</small></span></div><button id="start-game">ENTER THE CITY <span>↗</span></button><div class="intro-foot">FICTIONAL CITY • ORIGINAL GAME WORLD</div></div></section>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
